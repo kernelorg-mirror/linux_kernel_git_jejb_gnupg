@@ -61,6 +61,11 @@ gpg_agent_SOURCES = \
 	call-daemon.c \
 	learncard.c
 
+if HAVE_LIBTSS
+gpg_agent_SOURCES +=  divert-tpm2.c \
+	call-tpm2d.c
+endif
+
 common_libs = $(libcommon)
 commonpth_libs = $(libcommonpth)
 if HAVE_W32CE_SYSTEM

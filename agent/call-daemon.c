@@ -23,6 +23,7 @@
 /* daemon type to module mapping */
 static const int daemon_modules[DAEMON_MAX_TYPE] = {
   [DAEMON_SCD] = GNUPG_MODULE_NAME_SCDAEMON,
+  [DAEMON_TPM2D] = GNUPG_MODULE_NAME_TPM2DAEMON,
 };
 
 /* Definition of module local data of the CTRL structure.  */
