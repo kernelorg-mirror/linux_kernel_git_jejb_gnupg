@@ -19,6 +19,9 @@
 ## Process this file with automake to produce Makefile.in
 
 SUBDIRS = gpgscm openpgp migrations gpgsm gpgme pkits .
+if TEST_LIBTSS
+SUBDIRS += tpm2dtests
+endif
 
 GPGSM = ../sm/gpgsm
 
